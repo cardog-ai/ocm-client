@@ -1,0 +1,27 @@
+# Source files (we ship dist only)
+src/
+tsconfig.json
+tsup.config.ts
+
+# Development
+.github/
+.editorconfig
+.eslintrc.json
+.prettierrc
+.prettierignore
+.gitignore
+vitest.config.ts
+
+# Tests
+__tests__/
+*.test.ts
+*.spec.ts
+coverage/
+
+# Documentation (README, LICENSE, CHANGELOG are included via files field)
+CONTRIBUTING.md
+docs/
+
+# Misc
+.DS_Store
+*.log
