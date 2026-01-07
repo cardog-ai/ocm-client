@@ -63,7 +63,7 @@ export class OCMClient {
     this.apiKey = options.apiKey;
     this.baseUrl = options.baseUrl ?? DEFAULT_BASE_URL;
     this.version = options.version ?? DEFAULT_VERSION;
-    this.fetchFn = options.fetch ?? globalThis.fetch;
+    this.fetchFn = options.fetch ?? fetch.bind(globalThis);
     this.timeout = options.timeout ?? 30000;
     this.sessionToken = options.sessionToken;
   }

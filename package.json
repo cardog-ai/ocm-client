@@ -1,6 +1,6 @@
 {
   "name": "@cardog/ocm-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TypeScript client for the Open Charge Map API - access the world's largest open database of EV charging stations",
   "author": "Cardog <hello@cardog.io>",
   "license": "MIT",
